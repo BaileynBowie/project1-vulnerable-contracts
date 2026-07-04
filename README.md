@@ -1,66 +1,33 @@
-## Foundry
+# Project 1 — Vulnerable Smart Contracts
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+Smart contract security research project demonstrating three critical
+vulnerability classes found in real-world DeFi protocols.
 
-Foundry consists of:
+Built with Solidity and Foundry as part of a blockchain security portfolio.
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+## Vulnerabilities Demonstrated
 
-## Documentation
+| # | Vulnerability | Severity | Contract |
+|---|---|---|---|
+| 01 | Reentrancy | Critical | VulnerableBank.sol |
+| 02 | Missing Access Control | Critical | VulnerableAccessControl.sol |
+| 03 | Integer Overflow | High | VulnerableOverflow.sol |
 
-https://book.getfoundry.sh/
+## Structure
 
-## Usage
+- src/ — Vulnerable contracts
+- test/ — Exploit tests that prove each vulnerability
+- reports/ — Professional bug reports for each finding
 
-### Build
+## How to Run
 
-```shell
-$ forge build
-```
+Install Foundry: https://book.getfoundry.sh/
 
-### Test
 
-```shell
-$ forge test
-```
+All tests pass — each test proves a real exploit works against
+the vulnerable contract.
 
-### Format
+## Background
 
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+Built by a cybersecurity professional (CySA+, Security+, ISC2 CC)
+expanding into blockchain and smart contract security.
